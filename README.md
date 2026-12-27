@@ -19,9 +19,8 @@
 [![ffmpeg](https://img.shields.io/badge/ffmpeg-6.x-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
-[![Maintained](https://img.shields.io/badge/Maintained-yes-success?style=flat-square)](https://github.com/raiha-rifat007/videodownloader/graphs/commit-activity)
-[![Docker Pulls](https://img.shields.io/docker/pulls/raihan-rifat007/videodownloader?style=flat-square&logo=docker)](https://hub.docker.com/r/raihan-rifat007/videodownloader)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](#-contributing)
+[![Maintained](https://img.shields.io/badge/Maintained-yes-success?style=flat-square)](https://github.com/raihan-rifat007/VideoDownloader/graphs/commit-activity)
 [![GitHub Stars](https://img.shields.io/github/stars/raihan-rifat007/videodownloader?style=flat-square&logo=github)](https://github.com/raihan-rifat007/videodownloader/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/raihan-rifat007/videodownloader?style=flat-square&logo=github)](https://github.com/raihan-rifat007/videodownloader/network)
 [![GitHub Issues](https://img.shields.io/github/issues/raihan-rifat007/videodownloader?style=flat-square&logo=github)](https://github.com/raihan-rifat007/videodownloader/issues)
@@ -246,12 +245,13 @@ pip install yt-dlp
 The fastest way to get running. Single command, no dependencies on the host.
 
 ```bash
+docker build -t videodownloader:latest .
 docker run -d \
   --name videodownloader \
   -p 8899:8899 \
   -v videodownloader-downloads:/app/downloads \
   --restart unless-stopped \
-  ghcr.io/yourname/videodownloader:latest
+  videodownloader:latest
 ```
 
 Open **http://localhost:8899**
@@ -300,7 +300,7 @@ docker compose down
 Best for development or single-user desktop use.
 
 ```bash
-git clone https://github.com/yourname/videodownloader.git
+git clone https://github.com/raihan-rifat007/VideoDownloader.git
 cd videodownloader
 chmod +x videodownloader.sh
 ./videodownloader.sh
@@ -330,7 +330,7 @@ Full control over every step.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourname/videodownloader.git
+git clone https://github.com/raihan-rifat007/VideoDownloader.git
 cd videodownloader
 
 # Create and activate virtual environment
@@ -358,7 +358,6 @@ Video Downloader is configured entirely through **environment variables**. No co
 | `PORT` | `8899` | HTTP port the Flask server binds to |
 | `HOST` | `127.0.0.1` | Interface to bind — use `0.0.0.0` for LAN access |
 | `VIDEODOWNLOADER_NO_UPDATE` | *(unset)* | Set to `1` to skip yt-dlp auto-update on startup |
-| `RECLIP_NO_UPDATE` | *(unset)* | Legacy alias for the above |
 
 **Example — bind to all interfaces:**
 
@@ -595,7 +594,7 @@ videodownloader/
 ### Local dev environment
 
 ```bash
-git clone https://github.com/yourname/videodownloader.git
+git clone https://github.com/raihan-rifat007/VideoDownloader.git
 cd videodownloader
 
 python3 -m venv venv
@@ -882,7 +881,7 @@ Because soft, glassmorphic, neumorphic dashboards are everywhere. Brutalism is h
 </tr>
 </table>
 
-Have a feature request? [Open an issue](https://github.com/yourname/videodownloader/issues/new?template=feature_request.md) — we love a good idea.
+Have a feature request? [Open an issue](https://github.com/raihan-rifat007/VideoDownloader/issues/new) — we love a good idea.
 
 ---
 
@@ -1035,9 +1034,8 @@ SOFTWARE.
 
 <br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourname/videodownloader)
-[![Issues](https://img.shields.io/badge/Issues-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourname/videodownloader/issues)
-[![Discussions](https://img.shields.io/badge/Discussions-B78AFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourname/videodownloader/discussions)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raihan-rifat007/VideoDownloader)
+[![Issues](https://img.shields.io/badge/Issues-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raihan-rifat007/VideoDownloader/issues)
 
 <br />
 
